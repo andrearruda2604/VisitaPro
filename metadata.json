@@ -1,0 +1,8 @@
+{
+  "name": "ConstruRelatórios",
+  "description": "Aplicativo de gestão de visitas de campo e relatórios para construção civil.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
