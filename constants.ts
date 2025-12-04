@@ -91,6 +91,7 @@ export const MOCK_USER: User = {
 };
 
 export const ROLES_LIST = [
+  'Administrador',
   'Diretor',
   'Gerente Regional',
   'Gerente de Projetos',

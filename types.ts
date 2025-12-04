@@ -37,7 +37,7 @@ export interface Visit {
   assignedUserName?: string; // New field for display
 }
 
-export type Screen = 'LOGIN' | 'DASHBOARD' | 'NEW_VISIT' | 'VISIT_DETAILS' | 'SETTINGS';
+export type Screen = 'LOGIN' | 'DASHBOARD' | 'NEW_VISIT' | 'VISIT_DETAILS' | 'SETTINGS' | 'APPROVAL';
 
 export interface User {
   id?: string;
@@ -46,4 +46,5 @@ export interface User {
   role: string;
   hierarchy: string; // E.g., 'Gerência Regional', 'Supervisão'
   photoUrl?: string;
+  status?: 'pendente' | 'aprovado' | 'rejeitado';
 }
