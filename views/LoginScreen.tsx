@@ -56,24 +56,18 @@ export const LoginScreen: React.FC<LoginScreenProps> = ({ onLogin }) => {
         const { data, error } = await supabase.auth.signUp({
           email,
           password,
+          options: {
+            data: {
+              full_name: name,
+              role,
+              hierarchy
+            }
+          }
         });
 
         if (error) throw error;
 
         if (data.user) {
-          const { error: profileError } = await supabase
-            .from('profiles')
-            .insert({
-              id: data.user.id,
-              full_name: name,
-              email,
-              role,
-              hierarchy,
-              status: 'pendente'
-            });
-
-          if (profileError) throw profileError;
-
           setSuccess('Cadastro realizado com sucesso! Aguarde aprovação.');
           setActiveTab('login');
         }
